@@ -1,0 +1,11 @@
+# Install PyTorch FIRST (see README, step 3), then:  pip install -r requirements.txt
+numpy
+pandas
+pillow
+opencv-python
+imagehash
+scikit-learn
+scipy
+statsmodels
+matplotlib
+ultralytics
